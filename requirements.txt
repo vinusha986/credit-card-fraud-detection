@@ -10,3 +10,4 @@ reportlab
 sqlalchemy
 fastapi
 uvicorn
+shap
