@@ -1,0 +1,94 @@
+[
+    {
+        "model_name": "Logistic Regression",
+        "accuracy": 0.9755451002422668,
+        "precision": 0.061016949152542375,
+        "recall": 0.9183673469387755,
+        "f1_score": 0.11443102352193261,
+        "roc_auc": 0.9720931897660583,
+        "average_precision": 0.7189345875932897,
+        "confusion_matrix": [
+            [
+                55479,
+                1385
+            ],
+            [
+                8,
+                90
+            ]
+        ],
+        "classification_report": {
+            "Genuine": {
+                "precision": 0.9998558220844522,
+                "recall": 0.9756436409679234,
+                "f1-score": 0.9876013564632269,
+                "support": 56864.0
+            },
+            "Fraud": {
+                "precision": 0.061016949152542375,
+                "recall": 0.9183673469387755,
+                "f1-score": 0.11443102352193261,
+                "support": 98.0
+            },
+            "accuracy": 0.9755451002422668,
+            "macro avg": {
+                "precision": 0.5304363856184973,
+                "recall": 0.9470054939533494,
+                "f1-score": 0.5510161899925797,
+                "support": 56962.0
+            },
+            "weighted avg": {
+                "precision": 0.9982406012434122,
+                "recall": 0.9755451002422668,
+                "f1-score": 0.9860991147472014,
+                "support": 56962.0
+            }
+        }
+    },
+    {
+        "model_name": "Random Forest",
+        "accuracy": 0.9993679997191109,
+        "precision": 0.8297872340425532,
+        "recall": 0.7959183673469388,
+        "f1_score": 0.8125,
+        "roc_auc": 0.9606356699263836,
+        "average_precision": 0.836990973577243,
+        "confusion_matrix": [
+            [
+                56848,
+                16
+            ],
+            [
+                20,
+                78
+            ]
+        ],
+        "classification_report": {
+            "Genuine": {
+                "precision": 0.9996483083632272,
+                "recall": 0.9997186268992684,
+                "f1-score": 0.9996834663946822,
+                "support": 56864.0
+            },
+            "Fraud": {
+                "precision": 0.8297872340425532,
+                "recall": 0.7959183673469388,
+                "f1-score": 0.8125,
+                "support": 98.0
+            },
+            "accuracy": 0.9993679997191109,
+            "macro avg": {
+                "precision": 0.9147177712028902,
+                "recall": 0.8978184971231036,
+                "f1-score": 0.906091733197341,
+                "support": 56962.0
+            },
+            "weighted avg": {
+                "precision": 0.9993560716917018,
+                "recall": 0.9993679997191109,
+                "f1-score": 0.9993614274967033,
+                "support": 56962.0
+            }
+        }
+    }
+]
